@@ -3,7 +3,7 @@
 ### About this Wiki
 
 ### Installation and configuration
-[Installation BLTouch]() - Instructions for installation/cabling BLTouch.
+[Installation BLTouch]() - Instructions for installation/cabling BLTouch.  
 [Adjust configuration]() - Necessary changesfor use BLTouch.
 
 ## Essential Marlin Resources
