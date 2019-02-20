@@ -3,8 +3,8 @@
 ### About this Wiki
 
 ### Installation and configuration
-[Installation BLTouch]() - Instructions for installation/cabling BLTouch.  
-[Adjust configuration]() - Necessary changesfor use BLTouch.
+[Installation BLTouch](https://github.com/MNieddu91/Marlin-AI3M-BLTouch/wiki/Installation-BLTouch) - Instructions for installation/cabling BLTouch.  
+[Adjust configuration](https://github.com/MNieddu91/Marlin-AI3M-BLTouch/wiki/Adjust-configuration) - Necessary changesfor use BLTouch.
 
 ## Essential Marlin Resources
 [Marlin on Github](https://github.com/MarlinFirmware/Marlin) – The home of Marlin Development.  
