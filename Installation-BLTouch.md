@@ -28,10 +28,10 @@ In order for the BLTouch to work correctly, you must also check the path of the 
 
 - Ready! :-)  
 
-[mount01]: https://kore.cc/i3mega/download/blt/images/wiki/mount01.jpg "BLTouch Mount 01"
-[mount02]: https://kore.cc/i3mega/download/blt/images/wiki/mount02.jpg "BLTouch Mount 01"
-[wiring]: https://kore.cc/i3mega/download/blt/images/wiki/hotend.jpg "wiring"
-[trigorilla]: https://kore.cc/i3mega/download/blt/images/wiki/trigorilla.jpg "trigorilla"
+[mount01]: https://kore.cc/i3mega/download/images/blt/wiki/mount01.jpg "BLTouch Mount 01"
+[mount02]: https://kore.cc/i3mega/download/images/blt/wiki/mount02.jpg "BLTouch Mount 01"
+[wiring]: https://kore.cc/i3mega/download/images/blt/wiki/hotend.jpg "wiring"
+[trigorilla]: https://kore.cc/i3mega/download/images/blt/wiki/trigorilla.jpg "trigorilla"
 
 ### Quelle
 Tutorial - [DerDominik](https://github.com/DerDominik/Marlin-AnycubicI3Mega-BLTouch/wiki)  
