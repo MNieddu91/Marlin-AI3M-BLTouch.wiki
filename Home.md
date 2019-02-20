@@ -1,6 +1,9 @@
 # Anycubic i3 Mega Marlin (BLTouch) 1.1.9 by davidramiro & MNieddu91
 
 ### About this Wiki
+This wiki explains how to connect and customize BLTouch. 
+All changes in my firmware consist only of the necessary adjustments for use with BLTouch, nothing else.   
+**You will find the latest version of [davidramiro's firmware](https://github.com/davidramiro/Marlin-AI3M) with the necessary adjustments to BLTouch here.**
 
 ### Installation and configuration
 [Installation BLTouch](https://github.com/MNieddu91/Marlin-AI3M-BLTouch/wiki/Installation-BLTouch) - Instructions for installation/cabling BLTouch.  
