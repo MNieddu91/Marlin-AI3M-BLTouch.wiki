@@ -26,6 +26,8 @@ In order for the BLTouch to work correctly, you must also check the path of the 
 
 ![trigorilla][trigorilla]
 
+- Ready! :-)  
+
 [mount01]: https://kore.cc/i3mega/download/blt/images/wiki/mount01.jpg "BLTouch Mount 01"
 [mount02]: https://kore.cc/i3mega/download/blt/images/wiki/mount02.jpg "BLTouch Mount 01"
 [wiring]: https://kore.cc/i3mega/download/blt/images/wiki/hotend.jpg "wiring"
