@@ -72,6 +72,7 @@ M211 S0
 **!! Attention! This deactivates the software end stop !! If you don't pay attention now, you may be able to drive into the mechanics or the heating bed !!**
 
 Perform the following steps:
+- Preheat your Bed
 ```
 G28 (Homing is started)
 G1 Z5 (Lift print head)
