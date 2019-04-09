@@ -33,10 +33,9 @@ The following lines in the Configuration.h file are necessary for setting the BL
 - Line 982-986 -> Here you can select the BLTouch measurement method. I chose AUTO_BED_LEVELING_BILINEAR because it makes the most sense. Explanation for each mode can be found directly in the configuration file
 - Line 1029 -> Number of measuring points (5 means a 5x5 grid)
 - Line 1033-1036 -> Here you define the outer corners of the measuring grid. I have tried to approach or measure the outermost edges. If you don't have any problems here, leave this unchanged.
+- Line 1964 -> If you have Trigorilla 1.1 installed set 1, otherwise 0.
 
 **!! The preset values of the measuring grid refer to a mounting of the BLTouch holder directly in front of the nozzle (see [Installation guide](https://github.com/MNieddu91/Marlin-AI3M-BLTouch/wiki/Installation-BLTouch) in Wiki). If you have installed a different holder or print head, then the points of the grid must also be adapted!**
-
-**!! If you have the newest Trigorilla 1.1 installed, then you need further changes to get the BLTouch working. For this check [Changes for Trigorilla 1.1](https://github.com/MNieddu91/Marlin-AI3M-BLTouch/wiki/Changes-for-Trigorilla-1.1) !**
 
 For the first test you can change the above lines, compile a firmware and flash it.
 
