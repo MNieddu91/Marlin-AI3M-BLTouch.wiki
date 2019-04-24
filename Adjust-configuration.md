@@ -27,10 +27,11 @@ If everything is correct, continue with the BLTouch-specific settings.
 ### BLTouch-Configuration
 The following lines in the Configuration.h file are necessary for setting the BLTouch and must be adapted to your own requirements:
 
+- Line 745 -> If you have BLTouch v3 (newest Version), uncomment this line.
 - Line 785 -> Distance BLTouch to the nozzle on the X-axis (if you take the BLTouch holder from [here](https://www.thingiverse.com/thing:2824005), the value is already right)
 - Line 786 -> Distance BLTouch to the nozzle on the Y-axis (if you take the BLTouch holder from [here](https://www.thingiverse.com/thing:2824005), the value is already right)
 - Line 787 -> Distance BLTouch to the nozzle on the Z-axis (first set to 0; setting will be done afterwards)
-- Line 982-986 -> Here you can select the BLTouch measurement method. I chose AUTO_BED_LEVELING_BILINEAR because it makes the most sense. Explanation for each mode can be found directly in the configuration file
+- Line 982-986 -> Here you can select the BLTouch measurement method. I choose AUTO_BED_LEVELING_BILINEAR because it makes the most sense. Explanation for each mode can be found directly in the configuration file
 - Line 1029 -> Number of measuring points (5 means a 5x5 grid)
 - Line 1033-1036 -> Here you define the outer corners of the measuring grid. I have tried to approach or measure the outermost edges. If you don't have any problems here, leave this unchanged.
 - Line 1964 -> If you have Trigorilla 1.1 installed set 1, otherwise 0.
